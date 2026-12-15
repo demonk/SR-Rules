@@ -1,9 +1,0 @@
-# =========================================
-# 官方规则集补充
-# =========================================
-
-RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/WeChat/WeChat.list,DIRECT
-
-# =========================================
-# 微信规则结束
-# =========================================
