@@ -295,6 +295,7 @@ anchorfree.com
 ancsconf.org
 andfaraway.net
 android-x86.org
+android.chat.openai.com
 android.com
 androidapksfree.com
 androidify.com
@@ -433,6 +434,7 @@ auctions.yahoo.co.jp
 audacy.com
 audible.com
 auth0.com
+auth0.openai.com
 autodraw.com
 av.movie
 av01.tv
@@ -924,6 +926,7 @@ charlestonroadregistry.com
 chat.com
 chat.gle
 chat.lmsys.org
+chat.openai.com
 chat.openai.com.cdn.cloudflare.net
 chatgpt.com
 chatgpt.livekit.cloud
@@ -1152,6 +1155,7 @@ creaders.net
 createspace.com
 creativelab5.com
 cristyli.com
+crixet.com
 crocotube.com
 crossfire.co.kr
 crossmediapanel.com
@@ -1259,6 +1263,7 @@ deps.dev
 deps.info
 desc.se
 desipro.de
+desktop.chat.openai.com
 dessci.com
 deutsche-welle.de
 developers.box.net
@@ -2626,6 +2631,7 @@ investigating.wordpress.com
 investing.com
 invidio.us
 inxian.com
+ios.chat.openai.com
 ipac.global
 ipdefenseforum.com
 ipfire.org
@@ -3362,8 +3368,13 @@ nytimes.com
 nytimes.map.fastly.net
 nytimg.com
 nytstyle.com
+o207216.ingest.sentry.io
+o207216.ingest.us.sentry.io
+o33249.ingest.sentry.io
+o33249.ingest.us.sentry.io
 o3o.ca
 oaistatic.com
+oaistatsig.com
 oaiusercontent.com
 oanda.com
 oann.com
@@ -3431,10 +3442,15 @@ ooni.org
 open.firstory.me
 openai-api.arkoselabs.com
 openai.com
+openai.com.cdn.cloudflare.net
+openai.org
+openai.qualtrics.com
 openaiapi-site.azureedge.net
+openaiassets.blob.core.windows.net
 openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 openaicom.imgix.net
 openaicomproductionae4b.blob.core.windows.net
+openaimerge.com
 openapi-quote.longbridge.cn
 openapi-trade.longbridge.cn
 openapi.longbridge.cn
@@ -3933,6 +3949,7 @@ search.aol.com
 search.com
 search.xxx
 search.yahoo.co.jp
+searchgpt.com
 searx.me
 seattlefdc.com
 secretchina.com
@@ -3956,6 +3973,7 @@ sentry.io
 sesawe.net
 sethwklein.net
 setn.com
+setup.auth.openai.com
 sevenload.com
 sex.com
 sex3.com
@@ -4277,6 +4295,7 @@ tbcollege.org
 tbsec.org
 tbsn.org
 tbssqh.org
+tcr9i.chat.openai.com
 tdesktop.com
 teachparentstech.org
 techbang.com
