@@ -55,12 +55,14 @@ custom_key() {  # sr_custom_<X>.conf -> <X>
 # 3) 移除 DOMAIN-SUFFIX,cn,DIRECT 与 GEOIP,CN,DIRECT
 # 4) skip-proxy 移除 *.ls.apple.com，避免绕过代理
 apply_whitelist_ad_overrides() {
-  local file="$1" custom="$2" tmp
+  local file="$1" custom="$2" wechat_head="$3" wechat_tail="$4" tmp
   [[ -f "${file}" ]] || fail "待处理文件不存在: ${file}"
   [[ -f "${custom}" ]] || fail "自定义规则文件不存在: ${custom}"
+  [[ -f "${wechat_head}" ]] || fail "微信规则片段不存在: ${wechat_head}"
+  [[ -f "${wechat_tail}" ]] || fail "微信规则片段不存在: ${wechat_tail}"
   tmp="$(mktemp "${TMP_DIR}/whitelist_ad.XXXXXX")"
 
-  awk -v custom="${custom}" '
+  awk -v custom="${custom}" -v wechat_head="${wechat_head}" -v wechat_tail="${wechat_tail}" '
     BEGIN {
       n = split("gs-loc.apple.com gs-loc-cn.apple.com ls.apple.com cl1.apple.com cl2.apple.com cl3.apple.com cl4.apple.com cl5.apple.com cl2-cn.apple.com cl4-cn.apple.com clientflow.apple.com", domains, " ")
       for (i = 1; i <= n; i++) target[domains[i]] = 1
@@ -84,6 +86,8 @@ apply_whitelist_ad_overrides() {
       print "DOMAIN-SUFFIX,cl2-cn.apple.com,PROXY"
       print "DOMAIN-SUFFIX,cl4-cn.apple.com,PROXY"
       print "DOMAIN-SUFFIX,clientflow.apple.com,PROXY"
+      while ((getline line < wechat_head) > 0) print line
+      close(wechat_head)
       print "# <<< whitelist_ad overrides end <<<"
     }
     /^\[Rule\][[:space:]]*$/ {
@@ -106,6 +110,9 @@ apply_whitelist_ad_overrides() {
       print "RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ChinaMaxNoIP/ChinaMaxNoIP.list,Direct"
       print "DOMAIN-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ChinaMaxNoIP/ChinaMaxNoIP_Domain.list,Direct"
       print ""
+      while ((getline line < wechat_tail) > 0) print line
+      close(wechat_tail)
+      print ""
       cn_added = 1
     }
     { print }
@@ -117,6 +124,10 @@ apply_whitelist_ad_overrides() {
     || fail "whitelist_ad 覆盖失败：缺少 ChinaMaxNoIP RULE-SET"
   grep -qF "ChinaMaxNoIP_Domain.list,Direct" "${file}" \
     || fail "whitelist_ad 覆盖失败：缺少 ChinaMaxNoIP DOMAIN-SET"
+  grep -qF "USER-AGENT,MicroMessenger*,DIRECT" "${file}" \
+    || fail "whitelist_ad 覆盖失败：缺少微信 USER-AGENT 规则"
+  grep -qF "WeChat.list,DIRECT" "${file}" \
+    || fail "whitelist_ad 覆盖失败：缺少微信官方 RULE-SET"
 }
 
 for cf in "${CUSTOM_FILES[@]}"; do
@@ -188,8 +199,10 @@ for name in "${CONFIGS[@]}"; do
   fi
 
   if [[ "${name}" == "sr_top500_whitelist_ad.conf" ]]; then
-    apply_whitelist_ad_overrides "${OUT_DIR}/${name}" "${REPO_ROOT}/sr_custom_banlist.conf"
-    echo "    已应用 whitelist_ad 专用覆盖（custom banlist + Apple PROXY + 移除 CN 直连）"
+    apply_whitelist_ad_overrides "${OUT_DIR}/${name}" "${REPO_ROOT}/sr_custom_banlist.conf" \
+      "${REPO_ROOT}/scripts/fragments/whitelist_ad_wechat_head.rules" \
+      "${REPO_ROOT}/scripts/fragments/whitelist_ad_wechat_tail.rules"
+    echo "    已应用 whitelist_ad 专用覆盖（custom banlist + Apple PROXY + WeChat + ChinaMax + 移除 CN 直连）"
   fi
 
   processed=$((processed + 1))
