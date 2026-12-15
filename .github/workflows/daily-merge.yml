@@ -1,6 +1,9 @@
 name: Daily merge custom rules
 
 on:
+  push:
+    branches:
+      - main
   schedule:
     # GitHub 的 cron 使用 UTC 时间；01:00 UTC = 北京时间 09:00
     - cron: '0 1 * * *'
