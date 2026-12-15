@@ -8,6 +8,8 @@
 #        sr_custom_whitelist.conf -> 只合并进 *whitelist*.conf
 #    一个上游配置可命中多个自定义文件（如 banlist 与 top500_banlist），全部按序合并。
 # 3. 合并结果输出到 dist/，文件名与上游配置一致；未命中任何自定义文件的配置原样透传。
+# 4. 展开 sr_top500_whitelist_ad.conf 的 DIRECT/PROXY RULE-SET，
+#    分别与 Loyalsoldier 的 direct-list.txt、gfw.txt 合并去重后输出到 dist/。
 #
 set -euo pipefail
 
@@ -218,3 +220,10 @@ for name in "${CONFIGS[@]}"; do
 done
 
 echo "完成：共处理 ${processed}/${#CONFIGS[@]} 个配置到 ${OUT_DIR}"
+
+echo "==> 合并 direct-list.txt 与 gfw.txt（展开 whitelist_ad 的远程 RULE-SET）"
+python3 "${REPO_ROOT}/scripts/merge_domain_lists.py" \
+  --config "${OUT_DIR}/sr_top500_whitelist_ad.conf" \
+  --output-dir "${OUT_DIR}"
+
+echo "全部构建完成"

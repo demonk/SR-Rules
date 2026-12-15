@@ -71,5 +71,7 @@ DOMAIN-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master
 # 补充规则集
 # -----------------------------------------
 RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/AppleNews/AppleNews.list,PROXY
+RULE-SET,https://raw.githubusercontent.com/reallinzc/Shadowrocket/refs/heads/main/rules/Futu.list,PROXY
+RULE-SET,https://raw.githubusercontent.com/reallinzc/Shadowrocket/refs/heads/main/rules/Longbridge.list,PROXY
 RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ChinaMaxNoIP/ChinaMaxNoIP.list,Direct
 DOMAIN-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ChinaMaxNoIP/ChinaMaxNoIP_Domain.list,Direct

@@ -1,6 +1,6 @@
 # SR-Rules —— Shadowrocket 规则每日合并
 
-每天北京时间 9:00 自动从 [Johnshall/Shadowrocket-ADBlock-Rules-Forever](https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever) 拉取上游配置，与本地 [`sr_custom_banlist.conf`](sr_custom_banlist.conf) 合并后提交到本仓库 `dist/` 目录（文件名与上游一致）。
+每天北京时间 9:00 自动从 [Johnshall/Shadowrocket-ADBlock-Rules-Forever](https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever) 拉取上游配置，与本地 [`sr_custom_banlist.conf`](sr_custom_banlist.conf) 合并后提交到本仓库 `dist/` 目录（文件名与上游一致）。同一构建流程还会生成融合后的 `direct-list.txt` 与 `gfw.txt`。
 
 ## 合并逻辑
 
@@ -19,6 +19,23 @@
 `sr_top500_banlist_ad.conf`、`sr_top500_whitelist_ad.conf`、`sr_top500_banlist.conf`、`sr_top500_whitelist.conf`、`sr_cnip_ad.conf`、`sr_cnip.conf`、`sr_direct_banad.conf`、`sr_proxy_banad.conf`、`sr_backcn.conf`、`sr_backcn_ad.conf`、`sr_ad_only.conf`
 
 增删上游配置：修改 `scripts/build.sh` 里的 `CONFIGS` 数组；新增自定义规则集：直接创建 `sr_custom_<X>.conf` 文件即可。
+
+## DIRECT / PROXY 域名列表融合
+
+每次每日构建还会执行 [`scripts/merge_domain_lists.py`](scripts/merge_domain_lists.py)：
+
+1. 下载 Loyalsoldier 的 [`direct-list.txt`](https://cdn.jsdelivr.net/gh/Loyalsoldier/v2ray-rules-dat@release/direct-list.txt) 和 [`gfw.txt`](https://cdn.jsdelivr.net/gh/Loyalsoldier/v2ray-rules-dat@release/gfw.txt)；
+2. 读取生成后的 `dist/sr_top500_whitelist_ad.conf`，分别提取动作名为 `DIRECT` / `PROXY`（不区分大小写）的 `DOMAIN`、`DOMAIN-SUFFIX` 规则；
+3. 并行下载并展开这些动作对应的远程 `RULE-SET`，提取其中的 `DOMAIN`、`DOMAIN-SUFFIX`；`LAN` 等内置集合没有远程地址，自动跳过；
+4. 将展开的 DIRECT 域名融入 direct-list，将 PROXY 域名融入 gfw，统一转为小写、移除末尾点、排序并去重；
+5. 原子生成 `dist/direct-list.txt` 和 `dist/gfw.txt`。任一上游或远程 RULE-SET 下载失败时构建失败，不会用不完整列表覆盖旧产物。
+
+只提取明确的域名规则，不包含 `DOMAIN-KEYWORD`、`USER-AGENT`、IP 规则或单独的 `DOMAIN-SET`。输出不包含构建时间，内容未变化时不会产生新提交。
+
+固定访问地址：
+
+- https://raw.githubusercontent.com/demonk/SR-Rules/latest/dist/direct-list.txt
+- https://raw.githubusercontent.com/demonk/SR-Rules/latest/dist/gfw.txt
 
 ## 产物固定访问地址
 
@@ -68,4 +85,10 @@ shadowrocket://config/add/https://raw.githubusercontent.com/demonk/SR-Rules/late
 
 ```bash
 bash scripts/build.sh   # 产物在 dist/
+```
+
+如只需基于当前 `dist/sr_top500_whitelist_ad.conf` 重建两份域名列表：
+
+```bash
+python3 scripts/merge_domain_lists.py
 ```
