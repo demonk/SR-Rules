@@ -1730,6 +1730,7 @@ foreignpolicy.com
 form.new
 forms.new
 forum.cyberctm.com
+forwarder.workos.com
 fountmedia.io
 fourthinternational.org
 foxgay.com
@@ -1777,6 +1778,7 @@ fril.jp
 fring.com
 fringenetwork.com
 frommel.net
+frontend-apps-multi-region.workos.com
 frontlinedefenders.org
 froogle.com
 frootvpn.com
@@ -3897,6 +3899,7 @@ rts.ch
 rule34.us
 rule34.xxx
 rule34video.com
+rum.browser-intake-datadoghq.com
 rumble.com
 run.app
 rustdesk.com
@@ -3968,12 +3971,14 @@ seezone.net
 segment.io
 sehuatang.net
 sehuatang.org
+sendgrid.net
 sensortower.com
 sentry.io
 sesawe.net
 sethwklein.net
 setn.com
 setup.auth.openai.com
+setup.workos.com
 sevenload.com
 sex.com
 sex3.com
@@ -5009,6 +5014,7 @@ work2icu.org
 workatruna.com
 workerempowerment.org
 workers.dev
+workos.com
 worldjournal.com
 worldvpn.net
 wowgirls.com
