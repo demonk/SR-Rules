@@ -1525,6 +1525,7 @@ eesti.ee
 eevpn.com
 efksoft.com
 efukt.com
+ehgt.org
 eic-av.com
 eireinikotaerukai.com
 eksisozluk.com
@@ -2673,6 +2674,7 @@ itch.io
 itemfix.com
 itiger.com
 itigerup.com
+itsacg.com
 itshidden.com
 itunes-apple.com.akadns.net
 itweet.net
@@ -3299,6 +3301,7 @@ nfsc.press
 nfscofficial.com
 nftstorage.link
 nga.mil
+nhentai.com
 nhentai.net
 nic.cz.cc
 nic.gov
