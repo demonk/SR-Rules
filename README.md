@@ -28,7 +28,8 @@
 2. 读取生成后的 `dist/sr_top500_whitelist_ad.conf`，分别提取动作名为 `DIRECT` / `PROXY`（不区分大小写）的 `DOMAIN`、`DOMAIN-SUFFIX` 规则；
 3. 并行下载并展开这些动作对应的远程 `RULE-SET`，提取其中的 `DOMAIN`、`DOMAIN-SUFFIX`；`LAN` 等内置集合没有远程地址，自动跳过；
 4. 将展开的 DIRECT 域名融入 direct-list，将 PROXY 域名融入 gfw，统一转为小写、移除末尾点、排序并去重；
-5. 原子生成 `dist/direct-list.txt` 和 `dist/gfw.txt`。任一上游或远程 RULE-SET 下载失败时构建失败，不会用不完整列表覆盖旧产物。
+5. 按脚本中的 Apple 域名后缀（含已知 CDN 和 DNS 别名），把代理列表里匹配的域名移到直连列表。这一步也覆盖 Loyalsoldier 底表中的匹配项，仅影响 TXT 导出。
+6. 原子生成 `dist/direct-list.txt` 和 `dist/gfw.txt`。任一上游或远程 RULE-SET 下载失败时构建失败，不会用不完整列表覆盖旧产物。
 
 只提取明确的域名规则，不包含 `DOMAIN-KEYWORD`、`USER-AGENT`、IP 规则或单独的 `DOMAIN-SET`。输出不包含构建时间，内容未变化时不会产生新提交。
 

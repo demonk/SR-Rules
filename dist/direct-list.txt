@@ -8972,6 +8972,7 @@ adbrkwai.com
 adbxb.com
 adcdn.com
 adcdownload.apple.com
+adcdownload.apple.com.akadns.net
 adcomeon.com
 adcotechina.com
 addaad.com
@@ -11540,8 +11541,11 @@ appkaifa.com
 appkefu.com
 applausefz.com
 appldnld.apple.com
+appldnld.g.aaplimg.com
 apple-corer.com
 apple.com
+apple.comscoreresearch.com
+apple.news
 apple.www.letv.com
 apple110.com
 apple114.com
@@ -12728,6 +12732,7 @@ baetyl.tech
 bafangjuhe.com
 bafangwy.com
 baful.net
+bag.itunes.apple.com
 bagevent.com
 bags163.com
 bagsnet.com
@@ -18345,6 +18350,7 @@ cdn-gw-dv.vip
 cdn-speed.com
 cdn-uc.cc
 cdn-v.com
+cdn.apple-mapkit.com
 cdn.fun
 cdn.me
 cdn.shanghai.nyu.edu
@@ -18531,8 +18537,10 @@ cdrqxh.com
 cdrsigc.com
 cdrtvu.com
 cdruzhu.com
+cds-cdn.v.aaplimg.com
 cds-seal.com
 cds.apple.com
+cds.apple.com.akadns.net
 cdsb.com
 cdsb.mobi
 cdscdscdn.com
@@ -21722,8 +21730,19 @@ cl-kongtiao.com
 cl-power.com
 cl0438.com
 cl0579.com
+cl1-cdn.origin-apple.com.akadns.net
+cl1.apple.com
+cl2-cn.apple.com
+cl2.apple.com
 cl2.apple.com.edgekey.net.globalredir.akadns.net
 cl2009.com
+cl3-cdn.origin-apple.com.akadns.net
+cl3.apple.com
+cl4-cdn.origin-apple.com.akadns.net
+cl4-cn.apple.com
+cl4.apple.com
+cl5-cdn.origin-apple.com.akadns.net
+cl5.apple.com
 cl868.com
 clady.cc
 claiks.com
@@ -21799,6 +21818,8 @@ clicksun.net
 clickwifi.net
 clidone.com
 client51.com
+clientflow.apple.com
+clientflow.apple.com.akadns.net
 clifford-hospital.org
 cliffordtrading.com
 cliim.com
@@ -23462,6 +23483,7 @@ cone-x.com
 conele.com
 conew.com
 configuration.apple.com
+configuration.apple.com.akadns.net
 confluxrpc.com
 conghua.com
 congmiqq.com
@@ -25236,6 +25258,7 @@ cvtapi.com
 cvte.com
 cvtestatic.com
 cvtvcn.com
+cvws.apple-dns.net
 cwag.com
 cwbaike.com
 cwbgp.space
@@ -26601,6 +26624,7 @@ dczcy.com
 dczkj.com
 dczy168.com
 dd-advisor.com
+dd-cdn.origin-apple.com.akadns.net
 dd-gz.com
 dd-img.com
 dd.ma
@@ -35206,6 +35230,7 @@ gastank-china.com
 gastronomy.gov.mo
 gate-dhgames.com
 gateface.com
+gateway.fe.apple-dns.net
 gateweb3.cc
 gateweb3.io
 gaudie.org
@@ -37605,6 +37630,8 @@ grz-hx.com
 grzmz.com
 grzq.com
 gs-cdn.com
+gs-loc-cn.apple.com
+gs-loc.apple.com
 gs090.com
 gs12122.com
 gs1cn.org
@@ -37667,6 +37694,8 @@ gsnytz.com
 gsp4-cn.ls.apple.com.edgekey.net
 gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net
 gspaceteam.com
+gspe1-ssl.ls.apple.com
+gspe19-cn.ls-apple.com.akadns.net
 gspst.com
 gspt.com
 gspxonline.com
@@ -48036,6 +48065,7 @@ iclicash.com
 iclickstatic.com
 icliexpo.com
 icljt.com
+icloud-cdn.icloud.com.akadns.net
 icloud-content.com
 icloud-power.com
 icloud.cdn-apple.com
@@ -49252,8 +49282,11 @@ inibiru.com
 inicoapp.com
 inidc.net
 ininin.com
+init-p01md-lb.push-apple.com.akadns.net
 init-p01md.apple.com
+init-p01st-lb.push-apple.com.akadns.net
 init-p01st.push.apple.com
+init-s01st-lb.push-apple.com.akadns.net
 init-s01st.push.apple.com
 initaa.com
 initac.com
@@ -50199,6 +50232,7 @@ ituad.com
 ituchong.com
 itui.cc
 ituite.com
+itunes-apple.com.akadns.net
 itunes.apple.com
 itunesconnect.apple.com
 iturco.com
@@ -60492,6 +60526,7 @@ lrvin.com
 ls-doll.com
 ls-gb.com
 ls-hospital.com
+ls.apple.com
 ls.link
 ls0513.com
 ls1935.com
@@ -63063,6 +63098,8 @@ mesonart.com
 mesowe.com
 mesresearch.com
 messecloud.com
+mesu-cdn.apple.com.akadns.net
+mesu-china.apple.com.akadns.net
 mesu.apple.com
 meta-stone.com
 meta-verse.co
@@ -66357,6 +66394,11 @@ newqjsteel.com
 newrathon.com
 newrizon.com
 news-cdn.site
+news-client-search.apple.com
+news-edge.apple.com
+news-events.apple.com
+news.apple-dns.net
+news.iadsdk.apple.com
 news.yahoo.com
 news18a.com
 newscctv.net
@@ -68367,6 +68409,7 @@ oclkj.com
 ocngs.globalsign.com
 ocpuritech.com
 ocsjs.com
+ocsp-lb.apple.com.akadns.net
 ocsp.apple.com
 ocsp.globalsign.com
 ocsp2.globalsign.com
@@ -69103,6 +69146,7 @@ osc.cool
 oscaches.com
 oscarzhoud.com
 oscdn.apple.com
+oscdn.origin-apple.com.akadns.net
 oschina.com
 oschina.io
 oschina.net
@@ -69565,6 +69609,7 @@ panasonic-door.com
 panawincn.com
 panbrake.com
 pancake.apple.com
+pancake.cdn-apple.com.akadns.net
 pancares.com
 panchinasports.com
 panchip.com
@@ -70240,6 +70285,7 @@ phmacn.com
 phnixhome.com
 phnixpool.com
 pho.so
+phobos.apple.com
 phodal.com
 phoemix.net
 phoenix-ea.com
@@ -70697,7 +70743,9 @@ platform-cn.com
 platinum-traveller.com
 platinumchina.com
 play-analytics.com
+play-cdn.itunes-apple.com.akadns.net
 play.craft.moe
+play.itunes.apple.com
 play68.com
 play700.com
 play920.com
@@ -71227,6 +71275,7 @@ procetpoeinjector.com
 prochembio.com
 prociss.com
 procivi.net
+prod-support.apple-support.akadns.net
 prodcam.cc
 prodcutmodel.com
 productivity.wiki
@@ -82446,6 +82495,7 @@ stocke.com
 stockhn.com
 stockradar.net
 stockren.com
+stocks-sparkline-lb.apple.com.akadns.net
 stockstar.com
 stockwei.com
 stointl.com
@@ -82469,6 +82519,7 @@ storcezon.com
 store.apple.com
 store.apple.com.edgekey.net
 store.apple.com.edgekey.net.globalredir.akadns.net
+store.storeimages.apple.com.akadns.net
 store.storeimages.cdn-apple.com
 store12.com
 storeapi.net
@@ -83041,6 +83092,7 @@ suporpharm.com
 supplierlist.com
 supplygw.com
 supplywater.com
+support-china.apple-support.akadns.net
 support-cn.samsung.com
 support.apple.com
 support.globalsign.com
@@ -83192,6 +83244,7 @@ swat-js.com
 swatou.com
 swaywm.com
 swbbsc.com
+swcatalog-cdn.apple.com.akadns.net
 swcatalog.apple.com
 swcdn.apple.com
 swcdn.g.aaplimg.com
@@ -83200,6 +83253,7 @@ swchina.org
 swckc.com
 swdcmg.com
 swdist.apple.com
+swdist.apple.com.akadns.net
 swdyz.com
 sweet-data.com
 sweetalkos.com
@@ -83258,6 +83312,7 @@ swordtt.com
 swq242xc54.com
 swrjzxw.com
 swsbw.com
+swscan-cdn.apple.com.akadns.net
 swscan.apple.com
 swsegroup.com
 swskj.com
@@ -90071,6 +90126,7 @@ vailogchina.com
 vakku.com
 valiant-cn.com
 valid.apple.com
+valid.origin-apple.com.akadns.net
 valinbl.com
 valinresources.com
 valogin.com

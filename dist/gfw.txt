@@ -128,7 +128,6 @@ acmvalidations.com
 acmvalidationsaws.com
 activpn.com
 aculo.us
-adcdownload.apple.com.akadns.net
 adcex.com
 addictedtocoffee.de
 addons.mozilla.org
@@ -367,9 +366,6 @@ appbrain.com
 appbridge.ca
 appbridge.io
 appbridge.it
-appldnld.g.aaplimg.com
-apple.comscoreresearch.com
-apple.news
 appledaily.com
 appledaily.com.tw
 appledaily.tw
@@ -483,7 +479,6 @@ backchina.com
 backend-v2.crixet.com
 bad.news
 badiucao.com
-bag.itunes.apple.com
 bahamut.com.tw
 baidu.jp
 baijie.org
@@ -886,7 +881,6 @@ cdjp.org
 cdkworkshop.com
 cdn-images.mailchimp.com
 cdn-telegram.org
-cdn.apple-mapkit.com
 cdn.arstechnica.net
 cdn.jwplayer.com
 cdn.printfriendly.com
@@ -902,8 +896,6 @@ cdpeu.org
 cdpuk.co.uk
 cdpweb.org
 cdpwu.org
-cds-cdn.v.aaplimg.com
-cds.apple.com.akadns.net
 cdw.com
 cecc.gov
 cellulo.info
@@ -1029,17 +1021,6 @@ civilmedia.tw
 civitai.com
 cixiaoya.club
 ck101.com
-cl1-cdn.origin-apple.com.akadns.net
-cl1.apple.com
-cl2-cn.apple.com
-cl2.apple.com
-cl3-cdn.origin-apple.com.akadns.net
-cl3.apple.com
-cl4-cdn.origin-apple.com.akadns.net
-cl4-cn.apple.com
-cl4.apple.com
-cl5-cdn.origin-apple.com.akadns.net
-cl5.apple.com
 clashyun.com
 classicalguitarblog.net
 claude.ai
@@ -1053,8 +1034,6 @@ clementine-player.org
 clickserve.cc-dt.com
 clickserver.googleads.com
 client-api.arkoselabs.com
-clientflow.apple.com
-clientflow.apple.com.akadns.net
 clinica-tibet.ru
 clipconverter.cc
 cloud.dify.ai
@@ -1122,7 +1101,6 @@ communistcrimes.org
 communitychoicecu.com
 comparitech.com
 compileheart.com
-configuration.apple.com.akadns.net
 connect.facebook.net
 conoha.jp
 conscrypt.com
@@ -1200,7 +1178,6 @@ curvefish.com
 cusp.hk
 cutout.pro
 cutscenes.net
-cvws.apple-dns.net
 cw.com.tw
 cyberghostvpn.com
 cynscribe.com
@@ -1249,7 +1226,6 @@ db.tt
 dbgjd.com
 dcard.tw
 dcs-spotify.megaphone.fm
-dd-cdn.origin-apple.com.akadns.net
 ddc.com.tw
 ddex.io
 deadhouse.org
@@ -1877,7 +1853,6 @@ gate.hockeyapp.net
 gate.io
 gatecoin.com
 gateway.dev
-gateway.fe.apple-dns.net
 gather.com
 gaymap.cc
 gaywatch.com
@@ -2322,12 +2297,8 @@ grindr.com
 grok.com
 grokipedia.com
 ground.news
-gs-loc-cn.apple.com
-gs-loc.apple.com
 gsearch.media
 gsp.target.com
-gspe1-ssl.ls.apple.com
-gspe19-cn.ls-apple.com.akadns.net
 gsrc.io
 gstatic-cn.com
 gstatic.cn
@@ -2559,7 +2530,6 @@ icdf.org.tw
 icedrive.net
 icij.org
 icl-fi.org
-icloud-cdn.icloud.com.akadns.net
 icoco.com
 iconpaper.org
 icu-project.org
@@ -2625,9 +2595,6 @@ info-graf.fr
 infosec.exchange
 infura.io
 inherit.live
-init-p01md-lb.push-apple.com.akadns.net
-init-p01st-lb.push-apple.com.akadns.net
-init-s01st-lb.push-apple.com.akadns.net
 initiativesforchina.org
 inkbunny.net
 inkui.com
@@ -2693,7 +2660,6 @@ itiger.com
 itigerup.com
 itsacg.com
 itshidden.com
-itunes-apple.com.akadns.net
 itweet.net
 iuhrdf.org
 ivacy.com
@@ -2975,7 +2941,6 @@ lovetvshow.com
 lpsg.com
 lrfz.com
 lrip.org
-ls.apple.com
 lsd.org.hk
 lsm.org
 lsmchinese.org
@@ -3081,8 +3046,6 @@ meridian-trust.org
 meripet.com
 merit-times.com.tw
 messenger.com
-mesu-cdn.apple.com.akadns.net
-mesu-china.apple.com.akadns.net
 meta.ai
 meta.com
 metaaivm.com
@@ -3285,12 +3248,7 @@ newchen.com
 newhighlandvision.com
 newindianexpress.com
 newmitbbs.com
-news-client-search.apple.com
-news-edge.apple.com
-news-events.apple.com
-news.apple-dns.net
 news.ebc.net.tw
-news.iadsdk.apple.com
 news.livedoor.com
 news.mt.co.kr
 news.ntv.co.jp
@@ -3417,7 +3375,6 @@ oasisfeng.com
 oauthz.com
 observeit.net
 obyte.org
-ocsp-lb.apple.com.akadns.net
 october-review.org
 octocaptcha.com
 oculus.com
@@ -3513,7 +3470,6 @@ oricon.co.jp
 orient-doll.com
 orientaldaily.com.my
 orn.jp
-oscdn.origin-apple.com.akadns.net
 osfoora.com
 osmand.net
 otcbtc.com
@@ -3542,7 +3498,6 @@ pagead.l.google.com
 pagespeedmobilizer.com
 pageview.mobi
 paimon.moe
-pancake.cdn-apple.com.akadns.net
 pancakeswap.finance
 pandafan.pub
 pandapow.co
@@ -3598,7 +3553,6 @@ pewresearch.org
 phayul.com
 phmsociety.org
 phncdn.com
-phobos.apple.com
 phosphation13.rssing.com
 photodharma.net
 photofocus.com
@@ -3654,8 +3608,6 @@ pkqjiasu.com
 pkuanvil.com
 placemix.com
 play-asia.com
-play-cdn.itunes-apple.com.akadns.net
-play.itunes.apple.com
 playboy.com
 playboyplus.com
 player.fm
@@ -3742,7 +3694,6 @@ proactivebackend-pa.googleapis.com
 procopytips.com
 prod-controlbe.floonet.goog
 prod-databe.floonet.goog
-prod-support.apple-support.akadns.net
 prod.databe.floonet.goog
 production-openaicom-storage.azureedge.net
 project-syndicate.org
@@ -4231,12 +4182,10 @@ stel.com
 stephaniered.com
 sthoo.com
 stitcher.com
-stocks-sparkline-lb.apple.com.akadns.net
 stoptibetcrisis.net
 storage.yandex.net
 storagenewsletter.com
 store.steampowered.com
-store.storeimages.apple.com.akadns.net
 storj.io
 storm.mg
 storry.tv
@@ -4275,7 +4224,6 @@ superpages.com
 supervpn.net
 superzooi.com
 supjav.com
-support-china.apple-support.akadns.net
 supremecourt.gov
 suprememastertv.com
 surfeasy.com
@@ -4285,13 +4233,10 @@ surrenderat20.net
 suyingtv.com
 swagbucks.com
 swapspace.co
-swcatalog-cdn.apple.com.akadns.net
-swdist.apple.com.akadns.net
 swissinfo.ch
 swissvpn.net
 switch1.jp
 switchvpn.net
-swscan-cdn.apple.com.akadns.net
 sydney.bing.com
 sydneytoday.com
 sylfoundation.org
@@ -4786,7 +4731,6 @@ v2raycn.com
 v8.dev
 v8project.org
 valeursactuelles.com
-valid.origin-apple.com.akadns.net
 vansky.com
 vaticannews.va
 vatn.org

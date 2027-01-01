@@ -23,6 +23,18 @@ GFW_LIST_URL = (
     "https://cdn.jsdelivr.net/gh/Loyalsoldier/v2ray-rules-dat@release/gfw.txt"
 )
 ACTIONS = ("DIRECT", "PROXY")
+APPLE_DOMAIN_SUFFIXES = (
+    "apple.com", "apple.com.cn", "apple.news", "apple-dns.net", "apple-mapkit.com",
+    "aaplimg.com", "cdn-apple.com", "icloud.com", "icloud.com.cn",
+    "icloud-content.com", "me.com", "mzstatic.com", "itunes.com",
+    "apple.com.akadns.net", "apple.com.edgekey.net",
+    "apple.com.edgekey.net.globalredir.akadns.net",
+    "apple-mapkit.com.akadns.net", "apple-support.akadns.net",
+    "cdn-apple.com.akadns.net", "icloud.com.akadns.net", "itunes-apple.com.akadns.net",
+    "ls-apple.com.akadns.net", "origin-apple.com.akadns.net",
+    "push-apple.com.akadns.net", "apple.comscoreresearch.com",
+)
+APPLE_SUBDOMAIN_SUFFIXES = tuple(f".{suffix}" for suffix in APPLE_DOMAIN_SUFFIXES)
 
 
 def normalize_domain(value: str) -> str:
@@ -181,7 +193,8 @@ def main() -> int:
             contents[url] = future.result()
             print(f"  downloaded: {url}")
 
-    for action, output_name in (("DIRECT", "direct-list.txt"), ("PROXY", "gfw.txt")):
+    merged_lists = {}
+    for action in ACTIONS:
         upstream = domains_from_plain_list(contents[upstream_urls[action]])
         if not upstream:
             raise ValueError(f"no domains found in upstream list: {upstream_urls[action]}")
@@ -196,14 +209,24 @@ def main() -> int:
             expanded.update(rule_domains)
             print(f"  {url}: {len(rule_domains)} domains")
 
-        merged = upstream | expanded
-        output_path = args.output_dir / output_name
-        atomic_write_lines(output_path, merged)
+        merged_lists[action] = upstream | expanded
         print(
             f"[{action}] upstream={len(upstream)}, expanded local={len(expanded)}, "
-            f"added={len(expanded - upstream)}, overlap={len(expanded & upstream)}, "
-            f"total={len(merged)}"
+            f"added={len(expanded - upstream)}, overlap={len(expanded & upstream)}"
         )
+
+    apple_domains = {
+        domain for domain in merged_lists["PROXY"]
+        if domain in APPLE_DOMAIN_SUFFIXES or domain.endswith(APPLE_SUBDOMAIN_SUFFIXES)
+    }
+    merged_lists["PROXY"].difference_update(apple_domains)
+    merged_lists["DIRECT"].update(apple_domains)
+    print(f"Moved {len(apple_domains)} Apple domains from PROXY to DIRECT")
+
+    for action, output_name in (("DIRECT", "direct-list.txt"), ("PROXY", "gfw.txt")):
+        output_path = args.output_dir / output_name
+        atomic_write_lines(output_path, merged_lists[action])
+        print(f"[{action}] total={len(merged_lists[action])}")
         print(f"  wrote: {output_path}")
 
     return 0
